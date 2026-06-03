@@ -1,0 +1,9 @@
+data/raw/
+models/*.joblib
+reports/maintenance_report_*.md
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/

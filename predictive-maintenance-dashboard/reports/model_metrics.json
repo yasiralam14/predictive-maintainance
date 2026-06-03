@@ -1,0 +1,26 @@
+{
+  "regression": {
+    "model": "GradientBoostingRegressor",
+    "mae": 12.878,
+    "rmse": 18.1642,
+    "r_squared": 0.8064,
+    "train_date": "2026-06-03",
+    "n_train_samples": 16138,
+    "n_val_samples": 4493
+  },
+  "classification": {
+    "model": "RandomForestClassifier",
+    "accuracy": 0.9653,
+    "precision": 0.8919,
+    "recall": 0.8516,
+    "f1": 0.8713,
+    "auc_roc": 0.9879,
+    "train_date": "2026-06-03"
+  },
+  "clustering": {
+    "model": "KMeans",
+    "k": 2,
+    "silhouette_score": 0.4695,
+    "train_date": "2026-06-03"
+  }
+}
